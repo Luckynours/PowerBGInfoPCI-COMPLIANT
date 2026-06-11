@@ -8,7 +8,7 @@ Start-Transcript -Path $LogPath -Append
 # ============================================================
 # CONFIG
 # ============================================================
-$BaseUrl = "https://raw.githubusercontent.com/Luckynours/PowerBGInfoPCI-COMPLIANT/main.ps1"
+$BaseUrl = "https://raw.githubusercontent.com/Luckynours/PowerBGInfoPCI-COMPLIANT/main"
 
 $DataPath = "C:\ProgramData\PowerBGInfo"
 $WallpaperPath = "$DataPath\img19-resize.jpg"
